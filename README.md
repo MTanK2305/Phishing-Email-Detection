@@ -1,42 +1,103 @@
-# Phishing Email Detection & Investigation
+# 🛡️ Phishing Email Detection & Incident Response
 
-## Project Overview
-
-This project demonstrates a structured Security Operations Center (SOC) investigation of a simulated phishing email. The objective was to identify phishing indicators, collect evidence, analyze email metadata and headers, document Indicators of Compromise (IOCs), and produce investigation reports following SOC analyst documentation practices.
-
-The investigation was conducted in a controlled environment without interacting with the embedded hyperlink, ensuring safe analysis while preserving evidence.
-
----
-
-## Objectives
-
-- Analyze a suspicious phishing email.
-- Collect and preserve investigation evidence.
-- Perform email metadata analysis.
-- Analyze email headers.
-- Identify Indicators of Compromise (IOCs).
-- Document the complete investigation process.
-- Produce professional SOC investigation reports.
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Project](https://img.shields.io/badge/Project-SOC%20Analyst-blue)
+![MITRE](https://img.shields.io/badge/MITRE-T1566-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
-## Investigation Workflow
+# 📌 Project Overview
 
-1. Receive suspicious email.
-2. Perform initial observation.
-3. Collect email metadata.
-4. Analyze email headers.
-5. Identify phishing indicators.
-6. Document Indicators of Compromise (IOCs).
-7. Build investigation timeline.
-8. Maintain analyst investigation log.
-9. Record evidence inventory.
-10. Document lessons learned.
-11. Produce final incident report.
+This project demonstrates a complete phishing email investigation performed from the perspective of a Security Operations Center (SOC) Analyst.
+
+The investigation follows a structured incident response workflow, including email analysis, header examination, IOC identification, evidence collection, risk assessment, and incident documentation.
+
+The objective is to simulate a real-world phishing investigation while following security best practices.
 
 ---
 
-## Project Structure
+# 🎯 Objectives
+
+- Analyze a suspicious phishing email
+- Examine email metadata and headers
+- Identify Indicators of Compromise (IOCs)
+- Document investigation findings
+- Preserve investigation evidence
+- Produce professional SOC reports
+- Improve phishing detection awareness
+
+---
+
+# 🔍 Investigation Workflow
+
+```text
+Suspicious Email
+        │
+        ▼
+Initial Observation
+        │
+        ▼
+Email Metadata Collection
+        │
+        ▼
+Header Analysis
+        │
+        ▼
+IOC Identification
+        │
+        ▼
+Risk Assessment
+        │
+        ▼
+Incident Documentation
+        │
+        ▼
+Evidence Preservation
+```
+
+---
+
+# 🛠️ Tools Used
+
+| Tool | Purpose |
+|------|---------|
+| Gmail | Email analysis |
+| Gmail Show Original | Header analysis |
+| VS Code | Documentation |
+| Git | Version Control |
+| GitHub | Portfolio Hosting |
+| Markdown | Documentation |
+| Windows | Investigation Environment |
+
+---
+
+# 🧩 MITRE ATT&CK Mapping
+
+| Technique | ID | Description |
+|-----------|----|-------------|
+| Phishing | T1566 | Initial Access |
+| Spearphishing Link | T1566.002 | Credential Harvesting |
+| Valid Accounts (Potential) | T1078 | Possible objective after credential theft |
+
+---
+
+# 💡 Skills Demonstrated
+
+- Email Security Analysis
+- Email Header Analysis
+- IOC Collection
+- Threat Analysis
+- Phishing Investigation
+- Incident Documentation
+- Evidence Handling
+- Security Reporting
+- MITRE ATT&CK Mapping
+- SOC Investigation Workflow
+
+---
+
+# 📂 Project Structure
 
 ```text
 Phishing-Email-Detection/
@@ -51,111 +112,97 @@ Phishing-Email-Detection/
 │   ├── 07_Evidence_Inventory.md
 │   └── 08_Lessons_Learned.md
 │
-├── Incident Report/
-│   └── Incident_Report.pdf
-│
 ├── IOC Report/
 │   └── IOC_Report.pdf
 │
+├── Incident Report/
+│   ├── Incident_Report.md
+│   └── Incident_Report.pdf
+│
 ├── Sample Emails/
+│   └── Phishing_Email.txt
 │
 ├── Screenshots/
-│   ├── 01_Spam_Folder.png
-│   ├── 02_Email_View.png
-│   └── 03_Header_View.png
 │
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
 ---
 
-## Tools Used
+# 📸 Screenshots
 
-- Gmail
-- Mozilla Thunderbird
-- Visual Studio Code
-- Git
-- GitHub
-
----
-
-## Skills Demonstrated
-
-- Phishing Email Analysis
-- Email Header Analysis
-- Email Metadata Analysis
-- Indicators of Compromise (IOC) Identification
-- Threat Analysis
-- Security Documentation
-- Incident Investigation
-- Evidence Collection
-- SOC Investigation Workflow
-- Report Writing
-
----
-
-## Investigation Highlights
-
-- Identified sender impersonation.
-- Analyzed suspicious email headers.
-- Documented phishing indicators.
-- Preserved investigation evidence.
-- Created structured investigation reports.
-- Maintained complete investigation documentation.
-
----
-
-## Key Indicators Identified
-
-| Indicator | Observation |
-|-----------|-------------|
-| Sender Email | Personal Gmail account |
-| Display Name | IT Support Team |
-| Subject | Password Expiration Notice |
-| Hyperlink | Password verification URL |
-| Social Engineering | Urgency and impersonation |
-| Email Classification | Delivered to Gmail Spam folder |
-
----
-
-## Screenshots
-
-### Email Delivered to Spam Folder
+## Spam Folder
 
 ![Spam Folder](Screenshots/01_Spam_Folder.png)
 
 ---
 
-### Phishing Email
+## Phishing Email
 
 ![Email View](Screenshots/02_Email_View.png)
 
 ---
 
-### Email Header Analysis
+## Email Header
 
 ![Header](Screenshots/03_Header_View.png)
 
 ---
 
-## Lessons Learned
+# 🚨 Indicators of Compromise
 
-- Verify sender email addresses before trusting messages.
-- Be cautious of urgent password-related requests.
-- Avoid interacting with suspicious hyperlinks.
-- Preserve evidence throughout investigations.
-- Follow a structured SOC investigation workflow.
-
----
-
-## Disclaimer
-
-This project was created for educational and portfolio purposes only. The phishing email analyzed in this repository was part of a controlled simulation and was not associated with any real-world malicious activity.
+| IOC | Value |
+|------|-------|
+| Sender | securitynoticedemo58@gmail.com |
+| Display Name | IT Support Team |
+| Subject | Password Expiration Notice |
+| URL | https://example.com/m365-password-reset |
+| Social Engineering | Urgency / Fear |
 
 ---
 
-## Author
+# 🔎 Key Findings
+
+- Sender impersonated an internal IT support team.
+- A personal Gmail account was used instead of a corporate domain.
+- The message relied on urgency to influence user behavior.
+- The email contained a password verification hyperlink.
+- Gmail automatically classified the email as Spam.
+- No interaction with the embedded link occurred during the investigation.
+
+---
+
+# 📖 Lessons Learned
+
+- Verify sender email addresses before taking action.
+- Avoid clicking unexpected password reset links.
+- Inspect email headers during investigations.
+- Preserve evidence throughout the investigation.
+- Document findings using a structured SOC workflow.
+
+---
+
+# 🚀 Future Improvements
+
+- Analyze additional phishing samples.
+- Develop custom Splunk detection rules.
+- Create Sigma rules for phishing detection.
+- Integrate automated IOC enrichment.
+- Expand investigation using VirusTotal and AbuseIPDB.
+
+---
+
+# 👨‍💻 Author
 
 **Sahil Sonawane**
 
-SOC Analyst Aspirant
+Aspiring SOC Analyst | Cybersecurity Student
+
+GitHub: https://github.com/MTanK2305
+
+---
+
+# ⚠️ Disclaimer
+
+This project is intended solely for educational and portfolio purposes. The phishing email analyzed in this repository was created as a controlled simulation and does not represent a real-world attack.
