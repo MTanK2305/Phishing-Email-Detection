@@ -1,0 +1,21 @@
+From: IT Support Team <securitynoticedemo58@gmail.com>
+To: soc330560@gmail.com
+Subject: Password Expiration Notice
+Date: 31 July 2026
+
+Dear Employee,
+
+Our records indicate that your Microsoft 365 password is scheduled to expire within the next 24 hours.
+
+To avoid interruption of your email and Microsoft 365 services, please verify your account immediately using the secure training link below:
+
+https://example.com/m365-password-reset
+
+Failure to verify your account may result in temporary suspension of email access.
+
+If you have already updated your password, please disregard this message.
+
+Thank you,
+
+IT Support Team
+Internal IT Department

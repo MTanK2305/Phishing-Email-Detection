@@ -1,0 +1,117 @@
+Delivered-To: soc330560@gmail.com
+Received: by 2002:a05:7209:e086:10b0:10a:81c3:872d with SMTP id ej6-n1csp75410rbc;
+        Fri, 31 Jul 2026 02:08:20 -0700 (PDT)
+X-Received: by 2002:a17:903:4b07:b0:2ca:ce92:6e44 with SMTP id d9443c01a7336-2d046d6f447mr13296045ad.8.1785488900173;
+        Fri, 31 Jul 2026 02:08:20 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1785488900; cv=none;
+        d=google.com; s=arc-20260327;
+        b=aji4VLmbQb3x3kIxaJF322ESjLKeDXmZ5+Qb9qwKtBuWvKgqPcUDwOP6kmaQcSZC5Z
+         632Uu8m7NT3Xh+xUEJP/cQz28ElqNk4ZeiyumWy/D9edFWL/cUW/ppNDsUtEme8rAhf1
+         Wo2B20HI2cEHSRza5hJG5B+j14DqvTVXha2eorF+Wo4y0/wTo0Dx6pPqFRsBTYnibzST
+         Bdi4jV1n2CYooCHRZWugWt8T9i9dk0XA45ZPglBfTUFmeyLuQO6M7LbkGpkw8M2n9NMm
+         QbtbIPas8mZw0a9dDQ1ULWnT6xUmHKKGqnVe9NuhlwnuF5cLZrLQ7KJt/BHu8eH6NnnE
+         uWXQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=content-transfer-encoding:to:subject:from:content-language
+         :user-agent:mime-version:date:message-id:dkim-signature;
+        bh=3aH7WCsQ8oaiXMgUHsJQalyfS5CAZYd8CZgujQ74iY4=;
+        fh=l4/3ofnEB4NGNNfgDhi9aCj5FyfBodVvg+t+M1njJNg=;
+        b=FznElTgHS2ni+9M/j73yPvDNjpIr352YA+DKW02GdciEIAYyJNqt8UrCLJbezFfmzf
+         EuD2QO3uGi/te65V1c4j6haAuJi6PNFUHCdIdtXM5bw/iyG4acYKKdCJFM14pxBG4mdQ
+         zoxK82ZOy4fqMm0Vsjr7FEa7DMYjHfB3vuy1+uVlsx2b1LSyXH+zmSJHA43e09Z/50r7
+         WLB5iHtp7uE3rrIQ79Mi6r3Wlzb7poY9PkiIYLIYArArCgaliYPjMHaa6VhAc85KrJhD
+         AARY8dyeyHvwpSqsFgKEbxdv63VvBZHdOe20m6d66JPOizE/LbpOxIjD+2Hnzq+DQAnk
+         SD/A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=c8pk7loL;
+       spf=pass (google.com: domain of securitynoticedemo58@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=securitynoticedemo58@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <securitynoticedemo58@gmail.com>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com. [209.85.220.65])
+        by mx.google.com with SMTPS id d9443c01a7336-2d04b1217e9sor3568105ad.12.2026.07.31.02.08.19
+        for <soc330560@gmail.com>
+        (Google Transport Security);
+        Fri, 31 Jul 2026 02:08:20 -0700 (PDT)
+Received-SPF: pass (google.com: domain of securitynoticedemo58@gmail.com designates 209.85.220.65 as permitted sender) client-ip=209.85.220.65;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=c8pk7loL;
+       spf=pass (google.com: domain of securitynoticedemo58@gmail.com designates 209.85.220.65 as permitted sender) smtp.mailfrom=securitynoticedemo58@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20251104; t=1785488899; x=1786093699; dara=google.com;
+        h=content-transfer-encoding:content-type:to:subject:from
+         :content-language:user-agent:mime-version:date:message-id:from:to:cc
+         :subject:date:message-id:reply-to:content-type;
+        bh=3aH7WCsQ8oaiXMgUHsJQalyfS5CAZYd8CZgujQ74iY4=;
+        b=c8pk7loLBkN0PhI2ZFZgT9dhA+pml4YZDo7FhpRVLRvyCqCN78r7tU4rk8w5MJat1s
+         /rhPAnCB6Cm3AsEix223gmOd9MHQpqoYP5AcnQgfJ9nN5vVroh5f+fLuGXIBHdZSOySD
+         H3Zxxu/qeXBPzWfygCXxCpQfPb/brM1m74lof6MHs4gcDBRsJX2hPXjtFU8cfVwhSI9j
+         2wCZD7/4udR9AdXErw0vRDOnnmnI+vaI4vsDCBXpNjETpPdEEBJvxKZmY3gUp6wEnsjF
+         TnWAwKJc2OHteNtEUJcpJHg2TJls6xMg64+6/U3X0+KsVztdF4pKEKs+ICM7fq8V85Xs
+         731Q==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1785488899; x=1786093699;
+        h=content-transfer-encoding:content-type:to:subject:from
+         :content-language:user-agent:mime-version:date:message-id:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=3aH7WCsQ8oaiXMgUHsJQalyfS5CAZYd8CZgujQ74iY4=;
+        b=WG8Rw5x1YRc0N0tKWUVT9OTAbpqA2kSQHlEMxp4Yy9fzOB4kGPUUyg0ShKJFoi/HHp
+         refl+trGR+YFPcUqe6VPRJnw5x4sTNKRJ+g7VGGmWEAnJ25AX1abYOm8FEjIgfI9Kf47
+         5Mfba2UC0zQZFv5nU/cKKG0BYJMSDDkUvNg/5/0VH1u07khpmxGGYmOjcBXRtNI9Qwfv
+         MbrGiC59Qd6S5seHWNrMbm2kwYl0HM/ZDPJlG2XU2m4ptOS8wVXUEkVZwUwx9xEXPbQu
+         VSciLOn29r3KVpqXLXSHnZiWxjewXN7cg+veD4Yi4oFd5S4vm1RgywsA1jRKhm6pdQ5T
+         uJwA==
+X-Gm-Message-State: AOJu0YzN2mldEeRU6hLvJBhjS1OAfXvTQBHYIKR23PbRa8G/RxheY1H7
+	MaQgXiMnZmlrce4c9QrWRJevZQbBPz1p75KCK9/WGDdFM52yQ0jOLFXgnrf/kbpVhEABIIfq
+X-Gm-Gg: AR+sD13haLISyrg0H8UQ7KVPEPvprEyAGY5GPTYTc3uCbCBOzG989kY5urH25bbvM/m
+	X6mpLIRfnrKVB2quQ6WhuiJJ87/ZDO5SikCntLNfxIdUY3xa8nuGW3+REFu2LEK7dECwIhqolVC
+	MJStidz1FIAprKg4u+JvNlIZflobSxiNuMoY1HkgAlW9oVNHycPT/PmFufzUepUOj0MiEKSbJmK
+	z+l583NLDz4W2YFUQxF656IjIxy9igQk3OEsPruwGl3q4iG1Ph9cAhEzV0npu6DQacQkppklE/E
+	p6n8Dsch8eyHix+/pyPTLpaM0BgKfYl1nN/WFCvj/Vpxrgj7N0/2EquVoHO31utsmGt+z2OaeEl
+	Yrgj7hXrjXXXjsx8o6p2uABFtMwb6Js8SowkGM6mtO/x/+6rLivq+tUuqTtZhqu29HEKHix1s0h
+	HID9VKaFKzp0P4vQBvSKXmP/2LOo/+QuT7HppHXlhXyGJxKrCbv9OtP/mdc1pz3JwTBr0N8fLnK
+	TiSua1xywrT5UA04JD8+Ow77ejA+YUlxNcxDUM9N6A=
+X-Received: by 2002:a17:903:1786:b0:2ca:d873:3b34 with SMTP id d9443c01a7336-2d046e9792emr12795095ad.36.1785488899486;
+        Fri, 31 Jul 2026 02:08:19 -0700 (PDT)
+Return-Path: <securitynoticedemo58@gmail.com>
+Received: from ?IPV6:2401:4900:8816:40fb:c4c3:2ea0:fdd8:7a99? ([2401:4900:8816:40fb:c4c3:2ea0:fdd8:7a99])
+        by smtp.gmail.com with ESMTPSA id d9443c01a7336-2d04ae99af1sm2905295ad.33.2026.07.31.02.08.18
+        for <soc330560@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 31 Jul 2026 02:08:19 -0700 (PDT)
+Message-ID: <0f8b8bee-304d-4e1b-86b9-1a2a68fe4c43@gmail.com>
+Date: Fri, 31 Jul 2026 14:38:17 +0530
+MIME-Version: 1.0
+User-Agent: Mozilla Thunderbird
+Content-Language: en-US
+From: atk <securitynoticedemo58@gmail.com>
+Subject: Password Expiration Notice
+To: soc330560@gmail.com
+Content-Type: text/plain; charset=UTF-8; format=flowed
+Content-Transfer-Encoding: 7bit
+
+Dear Employee,
+
+Our records indicate that your password is scheduled to expire within 
+the next 24 hours.
+
+To avoid interruption of your email and Microsoft 365 services, please 
+verify your account immediately.
+
+https://example.com/m365-password-reset
+
+Failure to verify your account may result in temporary suspension of 
+email access.
+
+If you have already updated your password, please disregard this message.
+
+Thank you,
+
+IT Support Team
+
+Internal IT Department
+
